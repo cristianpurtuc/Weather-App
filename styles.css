@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    padding: 0;
+  }
+  
+  header {
+    background-color: darkslategrey;
+    color: white;
+  }
+  
+  main {
+    min-height: 500px;
+  }
+  
+  #city-list {
+    display: flex;
+  }
+  
+  .city {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 8px;
+    margin: 8px;
+  }
+  
+  .city strong {
+    display: block;
+  }
+  
+  .location-error-message,
+  .search-error-message {
+    display: none;
+    color: darkgoldenrod;
+    font-style: italic;
+    font-size: 14px;
+  }
+  
+  footer {
+    background-color: lightgrey;
+    border-top: 1px solid black;
+  }
+  
+  header,
+  main,
+  footer {
+    padding: 16px;
+  }

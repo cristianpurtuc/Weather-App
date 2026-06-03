@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="main.js"></script>
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+
+<body>
+    <header>
+        <h3>🌦️ Weather list</h3>
+    </header>
+    <main>
+        <h1>Welcome to our website!</h1>
+        <div>
+            <input type="text" id="city" placeholder="Enter a city name" />
+            <button id="btn-search">Search</button> or
+            <button id="btn-location">📍Use my location</button>
+            <p class="location-error-message">
+                There was an error determining your location, try entering for a city
+                name.
+            </p>
+            <p class="search-error-message">
+                There was an error fetching data. Please use a real city name.
+            </p>
+        </div>
+        <div id="city-list"></div>
+    </main>
+</body>
+
+</html>
